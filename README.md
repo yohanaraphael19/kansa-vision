@@ -17,6 +17,17 @@ off. Every action is audit-logged.
 
 ---
 
+## Demo
+
+The walkthrough shows the breast ultrasound prototype, including the original scan,
+a segmentation overlay, and a draft report for clinician review.
+
+[![KansaVision ultrasound prototype showing the original scan, segmentation overlay, and draft report](docs/kansavision-demo.png)](https://youtu.be/XsCZACxpWeg)
+
+[Watch the KansaVision walkthrough on YouTube](https://youtu.be/XsCZACxpWeg)
+
+---
+
 ## Pipeline
 
 Upload scan → Denoising → Enhancement → Segmentation → BI-RADS Classification → Clinical Report
